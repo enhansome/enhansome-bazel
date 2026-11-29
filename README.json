@@ -17,11 +17,11 @@
                 "id": 76734068,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T12:20:59Z",
-                "open_issues": 1591,
+                "last_commit": "2026-11-29T07:36:57Z",
+                "open_issues": 1593,
                 "owner": "renovatebot",
                 "repo": "renovate",
-                "stars": 23316,
+                "stars": 23325,
                 "topics": [
                   "azure-devops",
                   "bitbucket",
@@ -600,7 +600,7 @@
                 "open_issues": 18,
                 "owner": "bazelembedded",
                 "repo": "bazel-embedded",
-                "stars": 112,
+                "stars": 113,
                 "topics": [
                   "arm",
                   "bare-metal",
@@ -683,7 +683,7 @@
                 "open_issues": 100,
                 "owner": "bazelbuild",
                 "repo": "starlark",
-                "stars": 3143,
+                "stars": 3144,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:40:58.686Z"
@@ -777,8 +777,8 @@
                 "id": 425866965,
                 "language": "Starlark",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:59:54Z",
-                "open_issues": 88,
+                "last_commit": "2026-11-28T22:37:20Z",
+                "open_issues": 89,
                 "owner": "bazel-contrib",
                 "repo": "bazel-lib",
                 "stars": 182,
@@ -930,7 +930,7 @@
                 "open_issues": 251,
                 "owner": "buildbuddy-io",
                 "repo": "buildbuddy",
-                "stars": 809,
+                "stars": 808,
                 "topics": [
                   "bazel",
                   "build",
@@ -1686,7 +1686,7 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:00:04Z",
-                "open_issues": 118,
+                "open_issues": 119,
                 "owner": "bazel-contrib",
                 "repo": "buildtools",
                 "stars": 1203,
@@ -2044,11 +2044,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T12:22:05Z",
-                "open_issues": 3402,
+                "last_commit": "2026-11-29T11:28:44Z",
+                "open_issues": 3435,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201723,
+                "stars": 201820,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -2078,7 +2078,7 @@
                 "open_issues": 11,
                 "owner": "GoogleContainerTools",
                 "repo": "distroless",
-                "stars": 23314,
+                "stars": 23317,
                 "topics": [
                   "bazel",
                   "docker"
@@ -2098,8 +2098,8 @@
                 "id": 104231541,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:28:59Z",
-                "open_issues": 371,
+                "last_commit": "2026-11-28T21:21:11Z",
+                "open_issues": 373,
                 "owner": "abseil",
                 "repo": "abseil-cpp",
                 "stars": 18218,
@@ -2123,7 +2123,7 @@
                 "open_issues": 1,
                 "owner": "lucperkins",
                 "repo": "colossus",
-                "stars": 1045,
+                "stars": 1046,
                 "topics": [
                   "bazel",
                   "docker",
@@ -2400,7 +2400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:24:20.835Z",
+    "last_updated": "2026-11-29T12:38:32.984Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Bazel rules, tooling and resources.",

@@ -881,7 +881,7 @@ Have something to contribute or discuss? [Open a pull request](https://github.co
 
 ### General
 
-* [renovate](https://github.com/renovatebot/renovate) ⭐ 23,316 | 🐛 1,591 | 🌐 TypeScript | 📅 2026-11-28 - Automate WORKSPACE dependencies updates
+* [renovate](https://github.com/renovatebot/renovate) ⭐ 23,325 | 🐛 1,593 | 🌐 TypeScript | 📅 2026-11-29 - Automate WORKSPACE dependencies updates
 * [bazel-diff](https://github.com/Tinder/bazel-diff) ⭐ 542 | 🐛 8 | 🌐 Rust | 📅 2026-11-25 - Bazel Target Diffing between two revisions in Git, allowing for Test Target Selection and Selective Building
 * [bazelbuild/bazel-watcher](https://github.com/bazelbuild/bazel-watcher) ⭐ 521 | 🐛 18 | 🌐 Go | 📅 2026-10-06 - Automatically run Bazel commands when source files change
 * [bazelbuild/sandboxfs](https://github.com/bazelbuild/sandboxfs) ⚠️ Archived - A virtual file system for sandboxing
@@ -912,7 +912,7 @@ Toolchains enable authors to decouple their rule logic from platform-based selec
 * [bazelbuilds/bazel-toolchains](https://github.com/bazelbuild/bazel-toolchains) ⭐ 203 | 🐛 52 | 🌐 Go | 📅 2026-09-30 -  Bazel toolchain configurations to enable Google Cloud Remote Build Execution via Docker containers
 * [hexdae/bazel-arm-none-eabi](https://github.com/hexdae/bazel-arm-none-eabi) ⭐ 141 | 🐛 15 | 🌐 Starlark | 📅 2026-07-30 - embedded ARM toolchain
 * [f0rmiga/gcc-toolchain](https://github.com/f0rmiga/gcc-toolchain) ⭐ 139 | 🐛 31 | 🌐 Starlark | 📅 2026-10-06 - A fully-hermetic Bazel GCC toolchain for Linux
-* [bazelembedded/bazel-embedded](https://github.com/bazelembedded/bazel-embedded) ⭐ 112 | 🐛 18 | 🌐 Starlark | 📅 2024-04-25 - Set of bazel toolchains and tools, for compiling and uploading to embedded targets
+* [bazelembedded/bazel-embedded](https://github.com/bazelembedded/bazel-embedded) ⭐ 113 | 🐛 18 | 🌐 Starlark | 📅 2024-04-25 - Set of bazel toolchains and tools, for compiling and uploading to embedded targets
 * [vsco/bazel-toolchains](https://github.com/vsco/bazel-toolchains) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2019-01-14 - A collection of Bazel C++ build infrastructure based on Chromium's LLVM toolchain
 * [hexdae/toolchains\_riscv\_gnu](https://github.com/hexdae/toolchains_riscv_gnu) ⭐ 14 | 🐛 1 | 🌐 Starlark | 📅 2024-04-05 - RISC-V toolchain
 
@@ -920,21 +920,21 @@ Toolchains enable authors to decouple their rule logic from platform-based selec
 
 Starlark (formerly called Skylark) is Bazel's domain-specific language for writing BUILD definitions and rules.
 
-* [Language description](https://github.com/bazelbuild/starlark/) ⭐ 3,143 | 🐛 100 | 🌐 Python | 📅 2026-02-06
+* [Language description](https://github.com/bazelbuild/starlark/) ⭐ 3,144 | 🐛 100 | 🌐 Python | 📅 2026-02-06
 * [Starlark in Go](https://github.com/google/skylark) ⚠️ Archived
 * [Skylib](https://github.com/bazelbuild/bazel-skylib) ⭐ 444 | 🐛 149 | 🌐 Starlark | 📅 2026-11-02 - Common useful functions for writing custom build rules with Starlark
 * [Starlark in Rust](https://github.com/google/starlark-rust) ⚠️ Archived
-* [aspect\_bazel\_lib](https://github.com/aspect-build/bazel-lib) ⭐ 182 | 🐛 88 | 🌐 Starlark | 📅 2026-11-28 - More common useful functions for writing custom build rules with Starlark
+* [aspect\_bazel\_lib](https://github.com/aspect-build/bazel-lib) ⭐ 182 | 🐛 89 | 🌐 Starlark | 📅 2026-11-28 - More common useful functions for writing custom build rules with Starlark
 * [Stardoc](https://github.com/bazelbuild/stardoc) ⭐ 118 | 🐛 60 | 🌐 Java | 📅 2026-06-23 - Starlark documentation generator
 * [Bazel Common Libraries](https://github.com/google/bazel-common) ⭐ 90 | 🐛 18 | 🌐 Starlark | 📅 2026-11-11 - **Java-specific** Common functionality for Google's open-source libraries that are built with Bazel.
-* [Starlet](https://github.com/1set/starlet) ⭐ 51 | 🐛 2 | 🌐 Go | 📅 2026-11-17 - Go wrapper for [Starlark in Go](https://github.com/google/starlark-go) ⭐ 2,800 | 🐛 87 | 🌐 Go | 📅 2026-11-25 that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions.
+* [Starlet](https://github.com/1set/starlet) ⭐ 51 | 🐛 2 | 🌐 Go | 📅 2026-11-17 - Go wrapper for [Starlark in Go](https://github.com/google/starlark-go) ⭐ 2,802 | 🐛 87 | 🌐 Go | 📅 2026-11-25 that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions.
 * [Stardbg](https://github.com/laurentlb/stardbg) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2020-07-10 - A standalone debugger for Starlark
 * [Sphinx-Bazel](https://sphinx-bazel.readthedocs.io/en/latest/) - [Sphinx](http://www.sphinx-doc.org/en/master/) extension to read Bazel files to generate documentation ([GitHub](https://github.com/useblocks/sphinx-bazel) ⭐ 11 | 🐛 16 | 🌐 Python | 📅 2023-12-21)
 * [Official documentation](https://docs.bazel.build/versions/master/skylark/language.html)
 
 ### Remote caching and execution
 
-* [buildbuddy-io/buildbuddy](https://github.com/buildbuddy-io/buildbuddy) ⭐ 809 | 🐛 251 | 🌐 Go | 📅 2026-11-27 - Cloud or self-hosted remote caching and execution service written in Go, with Web UI for viewing and debugging build logs
+* [buildbuddy-io/buildbuddy](https://github.com/buildbuddy-io/buildbuddy) ⭐ 808 | 🐛 251 | 🌐 Go | 📅 2026-11-27 - Cloud or self-hosted remote caching and execution service written in Go, with Web UI for viewing and debugging build logs
 * [bazel-remote](https://github.com/buchgr/bazel-remote) ⭐ 793 | 🐛 90 | 🌐 Go | 📅 2026-11-11 - A simple remote cache for Bazel that supports HTTP and gRPC, with optional proxy backends for S3/GCS/HTTP.
 * [bazelbuild/bazel-buildfarm](https://github.com/bazelbuild/bazel-buildfarm) ⭐ 781 | 🐛 177 | 🌐 Java | 📅 2026-11-25 - Self-hosted remote caching and execution service written in Java
 * [Asana/bazels3cache](https://github.com/Asana/bazels3cache) ⚠️ Archived - Small web server for a Bazel cache that proxies to S3, allowing Bazel to work offline and has async uploads to make Bazel faster.
@@ -982,7 +982,7 @@ Tools for generating WORKSPACE and BUILD files from source code.
 
 ### BUILD file tools
 
-[bazelbuild/buildtools](https://github.com/bazelbuild/buildtools) ⭐ 1,203 | 🐛 118 | 🌐 Go | 📅 2026-11-27 contains:
+[bazelbuild/buildtools](https://github.com/bazelbuild/buildtools) ⭐ 1,203 | 🐛 119 | 🌐 Go | 📅 2026-11-27 contains:
 
 * Buildifier - Prettifier for `BUILD` and `.bzl` files
 * Buildozer - Manipulate `BUILD` file contents from the command line
@@ -1051,10 +1051,10 @@ Tools for generating WORKSPACE and BUILD files from source code.
 
 A list of projects built with Bazel:
 
-* [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) ⭐ 201,723 | 🐛 3,402 | 🌐 C++ | 📅 2026-11-28: Computation using data flow graphs for scalable machine learning.
-* [GoogleCloudPlatform/distroless](https://github.com/GoogleCloudPlatform/distroless) ⭐ 23,314 | 🐛 11 | 🌐 Starlark | 📅 2026-11-27 - Language focused docker images, minus the operating system.
-* [abseil/abseil-cpp](https://github.com/abseil/abseil-cpp) ⭐ 18,218 | 🐛 371 | 🌐 C++ | 📅 2026-11-27 - OSS collection of C++ code (compliant to C++11) designed to augment the C++ standard library.
-* [lucperkins/colossus](https://github.com/lucperkins/colossus) ⭐ 1,045 | 🐛 1 | 🌐 Starlark | 📅 2022-06-02 - An example microservice architecture for Kubernetes using Bazel, Go, Java, Docker, Kubernetes, Minikube, Gazelle, gRPC, Prometheus, Grafana, and more.
+* [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) ⭐ 201,820 | 🐛 3,435 | 🌐 C++ | 📅 2026-11-29: Computation using data flow graphs for scalable machine learning.
+* [GoogleCloudPlatform/distroless](https://github.com/GoogleCloudPlatform/distroless) ⭐ 23,317 | 🐛 11 | 🌐 Starlark | 📅 2026-11-27 - Language focused docker images, minus the operating system.
+* [abseil/abseil-cpp](https://github.com/abseil/abseil-cpp) ⭐ 18,218 | 🐛 373 | 🌐 C++ | 📅 2026-11-28 - OSS collection of C++ code (compliant to C++11) designed to augment the C++ standard library.
+* [lucperkins/colossus](https://github.com/lucperkins/colossus) ⭐ 1,046 | 🐛 1 | 🌐 Starlark | 📅 2022-06-02 - An example microservice architecture for Kubernetes using Bazel, Go, Java, Docker, Kubernetes, Minikube, Gazelle, gRPC, Prometheus, Grafana, and more.
 * [google/startup-os](https://github.com/google/startup-os) ⚠️ Archived - Working examples of Google's Open Source tools and Cloud.
 * [google/subpar](https://github.com/google/subpar) ⚠️ Archived - Subpar is a utility for creating self-contained python executables. It is designed to work well with Bazel.
 * [squzy/squzy](https://github.com/squzy/squzy) ⭐ 478 | 🐛 15 | 🌐 Go | 📅 2026-07-21 - is a high-performance open-source monitoring system written in Golang with Bazel. Using Bazel for testing, building and dockerize.
@@ -1163,4 +1163,4 @@ Bazel demo projects:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
