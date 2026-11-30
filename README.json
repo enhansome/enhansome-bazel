@@ -17,11 +17,11 @@
                 "id": 76734068,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T07:36:57Z",
-                "open_issues": 1593,
+                "last_commit": "2026-11-30T14:21:45Z",
+                "open_issues": 1591,
                 "owner": "renovatebot",
                 "repo": "renovate",
-                "stars": 23325,
+                "stars": 23340,
                 "topics": [
                   "azure-devops",
                   "bitbucket",
@@ -49,7 +49,7 @@
                 "language": "Rust",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T16:45:54Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "Tinder",
                 "repo": "bazel-diff",
                 "stars": 542,
@@ -683,7 +683,7 @@
                 "open_issues": 100,
                 "owner": "bazelbuild",
                 "repo": "starlark",
-                "stars": 3144,
+                "stars": 3146,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:40:58.686Z"
@@ -806,7 +806,7 @@
                 "open_issues": 60,
                 "owner": "bazelbuild",
                 "repo": "stardoc",
-                "stars": 118,
+                "stars": 119,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:40:58.686Z"
@@ -926,8 +926,8 @@
                 "id": 240583093,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T10:57:23Z",
-                "open_issues": 251,
+                "last_commit": "2026-11-30T13:53:10Z",
+                "open_issues": 252,
                 "owner": "buildbuddy-io",
                 "repo": "buildbuddy",
                 "stars": 808,
@@ -1308,7 +1308,7 @@
                 "open_issues": 100,
                 "owner": "hedronvision",
                 "repo": "bazel-compile-commands-extractor",
-                "stars": 921,
+                "stars": 922,
                 "topics": [
                   "bazel",
                   "bazel-build",
@@ -1346,7 +1346,7 @@
                 "open_issues": 116,
                 "owner": "georgewfraser",
                 "repo": "java-language-server",
-                "stars": 818,
+                "stars": 819,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:40:58.686Z"
@@ -1578,8 +1578,8 @@
                     "id": 148143775,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-19T21:32:04Z",
-                    "open_issues": 72,
+                    "last_commit": "2026-11-30T03:49:48Z",
+                    "open_issues": 74,
                     "owner": "bazel-contrib",
                     "repo": "vscode-bazel",
                     "stars": 298,
@@ -1689,7 +1689,7 @@
                 "open_issues": 119,
                 "owner": "bazel-contrib",
                 "repo": "buildtools",
-                "stars": 1203,
+                "stars": 1204,
                 "topics": [
                   "bazel",
                   "build-tool",
@@ -2044,11 +2044,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T11:28:44Z",
-                "open_issues": 3435,
+                "last_commit": "2026-11-30T14:29:28Z",
+                "open_issues": 3440,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201820,
+                "stars": 201869,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -2078,7 +2078,7 @@
                 "open_issues": 11,
                 "owner": "GoogleContainerTools",
                 "repo": "distroless",
-                "stars": 23317,
+                "stars": 23324,
                 "topics": [
                   "bazel",
                   "docker"
@@ -2098,8 +2098,8 @@
                 "id": 104231541,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:21:11Z",
-                "open_issues": 373,
+                "last_commit": "2026-11-30T14:02:36Z",
+                "open_issues": 378,
                 "owner": "abseil",
                 "repo": "abseil-cpp",
                 "stars": 18218,
@@ -2400,7 +2400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:38:32.984Z",
+    "last_updated": "2026-11-30T14:29:40.138Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Bazel rules, tooling and resources.",
